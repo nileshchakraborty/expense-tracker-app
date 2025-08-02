@@ -1,0 +1,13 @@
+# This file specifies the Flutter version used by your project.
+# It is used by some IDEs and tools to ensure compatibility.
+# You can update this version as needed for your project.
+
+flutter:
+  version: "3.22.0"
+  dependencies:
+    flutter:
+      sdk: flutter
+    flutter_secure_storage: ^9.0.0
+    local_auth: ^2.1.6
+    encrypt: ^5.0.1
+    path_provider: ^2.1.2

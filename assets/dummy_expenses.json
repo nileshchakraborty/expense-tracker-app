@@ -1,0 +1,7 @@
+[
+  {"id": "1", "title": "Groceries", "amount": 120.50, "date": "2025-07-30", "category": "Food"},
+  {"id": "2", "title": "Bus Ticket", "amount": 15.00, "date": "2025-07-31", "category": "Transport"},
+  {"id": "3", "title": "Electricity Bill", "amount": 75.30, "date": "2025-07-27", "category": "Bills"},
+  {"id": "4", "title": "T-shirt", "amount": 30.00, "date": "2025-07-29", "category": "Shopping"}
+]
+
